@@ -1,0 +1,7 @@
+name,provider,size_gb,status,source,notes
+qwen2.5:7b-instruct-q4_K_M,ollama,4.7,✅ 正常,Ollama官方,中文日常/编程主力
+deepseek-r1:7b,ollama,4.7,✅ 正常,Ollama官方,推理/数学/逻辑
+llama2-uncensored:7b,ollama,3.8,✅ 正常,Ollama官方,无审查英文模型
+huihui-moe-fix,ollama,7.6,✅ 正常,本地修复版,Qwen3MoE 12.5B 英文专用
+qwen2:0.5b,ollama,0.4,✅ 正常,Ollama官方,秒回小模型
+deepseek-chat,deepseek,0,🌐 云端,DeepSeek API,复杂任务付费备用
